@@ -33,7 +33,7 @@ while start:  # loop for choosing numbers and operations
         print("Input a valid number!")
     except Exception:
         print("Something went wrong!")
-    print(calc)
+    print(*calc)
 
 # this loop searches the tuple for multiplication and division operators and performs the operation
 i = 0
